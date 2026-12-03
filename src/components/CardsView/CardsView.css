@@ -1,0 +1,13 @@
+.gallery {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px 60px;
+  justify-content: start;
+}
+
+.gallery__item {
+  width: 200px;
+}

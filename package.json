@@ -1,5 +1,5 @@
 {
-  "name": "template-yarn-vite-react",
+  "name": "online-store",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -8,6 +8,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "normalize.css": "^8.0.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

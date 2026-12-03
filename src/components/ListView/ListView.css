@@ -1,0 +1,4 @@
+.gallery--list {
+  display: grid;
+  gap: 5px;
+}
